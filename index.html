@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2 Major — турнирная сетка</title>
+<style>
+:root{color-scheme:dark;--card:#141925;--bd:#ffffff17;--tx:#eceff6;--mu:#8089a0;--ac:#ff9f1c;--w:#2ecc71;--l:#e5484d;--g:linear-gradient(135deg,#ffb84d,#ff6a1a)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--tx);font:14px/1.4 system-ui,sans-serif;padding:28px 20px 70px;background:radial-gradient(900px 500px at 10% -5%,#3a2208cc,transparent 60%),radial-gradient(800px 500px at 95% 0,#1d2a6acc,transparent 60%),radial-gradient(700px 600px at 50% 110%,#3b0f2acc,transparent 60%),#07090e fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0,#000,transparent 75%)}
+body::after{content:"";position:fixed;z-index:-1;width:560px;height:560px;left:-160px;top:25%;border-radius:50%;background:radial-gradient(#ff7a1a30,transparent 70%);filter:blur(30px);pointer-events:none;animation:fl 16s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(85vw,-15vh)}}@keyframes up{from{opacity:0;transform:translateY(12px)}}@keyframes pl{50%{opacity:.25}}@keyframes gl{50%{box-shadow:0 0 26px #ff9f1c}}
+header{text-align:center;margin-bottom:20px}
+.bdg{display:inline-flex;align-items:center;gap:8px;padding:5px 14px;border:1px solid #ff9f1c66;border-radius:99px;background:#ff9f1c14;color:#ffc46b;font-size:11px;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.bdg i{width:7px;height:7px;border-radius:50%;background:var(--l);box-shadow:0 0 10px var(--l);animation:pl 1.4s infinite}
+h1{margin:0;font-size:clamp(30px,7vw,64px);font-weight:900;letter-spacing:4px;line-height:1.05;text-transform:uppercase;background:linear-gradient(90deg,#ffd27a,#ff9f1c,#ff6a1a,#ffd27a);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px #ff9f1c55);animation:ts 5s ease-in-out infinite alternate}
+@keyframes ts{to{background-position:100% 0}}
+header p{margin:10px 0 16px;color:var(--mu);letter-spacing:4px;font-size:12px;text-transform:uppercase}
+.bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:16px}
+button{font:inherit;color:var(--tx);background:#ffffff0a;border:1px solid #ffffff1c;border-radius:99px;padding:8px 18px;cursor:pointer;transition:.2s;backdrop-filter:blur(8px)}
+button:hover{transform:translateY(-2px);border-color:var(--ac)}
+button.p{background:var(--g);color:#1a0d00;border:0;font-weight:800;box-shadow:0 0 20px #ff9f1c66}
+input{font:inherit;color:var(--tx);background:#0b0e16;border:1px solid var(--bd);border-radius:8px;padding:7px 9px;width:100%}
+.stp{display:flex;gap:10px;max-width:1000px;margin:0 auto 26px;overflow-x:auto;padding:4px}
+.st{flex:1;min-width:190px;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:#ffffff08;border:1px solid var(--bd);cursor:pointer;transition:.2s;opacity:.55}
+.st:hover{transform:translateY(-2px)}.st.d,.st.a,.st.c{opacity:1}
+.st b{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#ffffff12;flex:none}
+.st.d b{background:var(--w);color:#04130a}.st.a b{background:var(--g);color:#1a0d00;animation:gl 1.6s infinite}
+.st.c{border-color:var(--ac);box-shadow:0 0 24px #ff9f1c44}.st>div{flex:1}.st strong{display:block}.st small{color:var(--mu)}
+.st u{display:block;height:4px;border-radius:4px;background:#ffffff14;margin-top:7px;overflow:hidden;text-decoration:none}
+.st u span{display:block;height:100%;background:var(--g);transition:width .5s}.st.d u span{background:var(--w)}
+h3{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#aab3c7}
+h3::before,h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#ffffff30)}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(225px,1fr)) minmax(210px,1fr);gap:14px;overflow-x:auto;padding-bottom:12px;align-items:start}
+.grp{background:linear-gradient(#171c2a99,#0e121c99);backdrop-filter:blur(8px);border:1px solid var(--bd);border-top:2px solid var(--ac);border-radius:12px;padding:8px;margin-bottom:12px;box-shadow:0 10px 30px #0006;animation:up .45s both}
+h4{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px;font-size:13px}
+h4 b{background:var(--g);color:#111;padding:1px 10px;border-radius:6px;letter-spacing:1px;box-shadow:0 0 12px #ff9f1c66}h4 span{color:var(--mu);font-size:11px}
+h4.g{color:var(--w);text-shadow:0 0 12px #2ecc7188}h4.r{color:var(--l);text-shadow:0 0 12px #e5484d88}
+.m{background:linear-gradient(#1b2132,#131825);border:1px solid var(--bd);border-radius:10px;margin-bottom:7px;overflow:hidden;box-shadow:0 4px 14px #0007;transition:.2s;animation:up .4s both}
+.m:hover{transform:translateY(-2px);border-color:#ff9f1c88;box-shadow:0 8px 24px #000a,0 0 16px #ff9f1c33}
+.m small{display:block;padding:2px 8px;font-size:10px;color:var(--mu);letter-spacing:1px}
+.t{display:flex;align-items:center;gap:8px;padding:7px 8px;cursor:pointer;border-left:3px solid transparent}
+.t+.t{border-top:1px solid var(--bd)}.t:hover{background:#ffffff0a}
+.t.w{background:linear-gradient(90deg,#2ecc7133,transparent);border-left-color:var(--w);font-weight:700}.t.w .n::after{content:" ✓";color:var(--w)}
+.t.l{opacity:.45}.t.l .lg{filter:grayscale(1)}
+.n{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tbd{color:var(--mu);font-style:italic}
+.lg{width:24px;height:24px;border-radius:50%;background:#ffffff14;display:inline-grid;place-items:center;font:800 9px system-ui;color:#fff;flex:none;object-fit:contain;font-style:normal;box-shadow:0 0 0 2px #ffffff14,0 3px 8px #0008}
+.rc{font-style:normal;font-size:11px;color:var(--mu);background:#ffffff0d;border-radius:5px;padding:1px 6px}
+.sc{width:36px;text-align:center;padding:3px;font-weight:800;border-radius:6px}.t.w .sc{background:var(--w);color:#04130a;border-color:var(--w)}
+.empty{border:1px dashed var(--bd);border-radius:12px;padding:26px;text-align:center;color:var(--mu);background:#ffffff05}
+.res{display:flex;align-items:center;gap:8px;background:linear-gradient(90deg,#1b2132,#131825);border:1px solid var(--bd);border-radius:8px;padding:6px 8px;margin-bottom:5px;transition:.2s}
+.res:hover{transform:translateX(3px)}.res em{color:var(--mu);font-style:normal}
+.pb{display:flex;gap:34px;min-height:540px;overflow-x:auto;padding:10px 24px 16px 4px}
+.pc{display:flex;flex-direction:column;min-width:235px;flex:1}.pcol{flex:1;display:flex;flex-direction:column}
+.g2{flex:1;display:flex;flex-direction:column;justify-content:space-around;position:relative}
+.g2::after{content:"";position:absolute;right:-18px;top:25%;bottom:25%;width:18px;border:2px solid #ff9f1caa;border-left:0;border-radius:0 8px 8px 0;filter:drop-shadow(0 0 5px #ff9f1c)}
+.g2::before{content:"";position:absolute;right:-34px;top:50%;width:16px;border-top:2px solid #ff9f1caa;filter:drop-shadow(0 0 5px #ff9f1c)}
+.g1{flex:1;display:flex;flex-direction:column;justify-content:center}
+.pc:last-child .m{border-color:#ffd27a;box-shadow:0 0 30px #ff9f1c55;transform:scale(1.06)}
+.champ{position:relative;overflow:hidden;text-align:center;margin-top:26px;padding:18px;border-radius:14px;border:2px solid #ffd27a;background:linear-gradient(135deg,#3a2608,#1a1206);box-shadow:0 0 50px #ff9f1c88;font-size:24px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:#ffd27a;animation:up .6s both}
+.champ::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#ffffff33 50%,transparent 65%);animation:sh 2.6s infinite}
+@keyframes sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}@keyframes bn{50%{transform:translateY(-8px) scale(1.1)}}
+.champ div{font-size:38px;animation:bn 1.6s infinite;filter:drop-shadow(0 0 14px #ffc46b)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:8px}
+.row{display:flex;align-items:center;gap:6px}.row b{width:24px;color:var(--mu);font-weight:400;text-align:right}
+h5{margin:20px 0 8px;color:var(--ac);font-size:13px;letter-spacing:1px}
+.hint{text-align:center;color:var(--mu);padding:50px}
+::-webkit-scrollbar{height:9px;width:9px}::-webkit-scrollbar-thumb{background:#ff9f1c55;border-radius:9px}::-webkit-scrollbar-track{background:transparent}
+</style>
+</head>
+<body>
+<header>
+<div class="bdg"><i></i>Counter-Strike 2 · Major Championship</div>
+<h1 id="ttl"></h1>
+<p>Сингапур · 24 ноября — 13 декабря 2026 · 32 команды</p>
+<div class="bar"><button class="p" onclick="simAll()">⚡ Симулировать весь Major</button><button onclick="tab=0;draw()">⚙ Команды</button><button onclick="resetRes()">↺ Сбросить результаты</button></div>
+</header>
+<div id="stp" class="stp"></div>
+<div id="app"></div>
+<script>
+const $=s=>document.querySelector(s),R=(a,b)=>Array.from({length:b-a},(_,i)=>a+i),rnd=n=>Math.floor(Math.random()*n);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const TM=['MOUZ','Team Vitality','FURIA','Aurora','Team Spirit','BetBoom Team','Team Falcons','Legacy','FUT Esports','Nemiga','G2 Esports','The One','NAVI','Astralis','The MongolZ','MIBR','NiP','PARIVISION','HEROIC','FaZe Clan','Team Liquid','Eternal Fire','100 Thieves','9z','M80','DENDELE','Imperial','Wildcard','GOSH','FlyQuest','Chinggis Warriors','Lynn Vision'];
+const init=()=>({v:2,title:'PGL Major Singapore 2026',teams:TM.map(n=>({n,l:''})),sw:[[],[],[]],po:{qf:[null,null,null,null],sf:[null,null],f:null},sc:{}});
+let S;try{S=JSON.parse(localStorage.getItem('cs2'))}catch(e){}
+if(!S||S.v!=2||S.sw.some(r=>r.flat().some(m=>!m.k)))S=init();
+let tab=1,CR=null;const save=()=>{try{localStorage.setItem('cs2',JSON.stringify(S))}catch(e){}};
+const N=i=>esc(S.teams[i].n);
+const L=i=>{const t=S.teams[i];return t.l?`<img class="lg" src="${esc(t.l)}" alt="" onerror="this.style.visibility='hidden'">`:`<i class="lg" style="background:hsl(${[...t.n].reduce((a,c)=>a+c.charCodeAt(0)*37,0)%360} 55% 34%)">${esc(t.n.replace(/[^\p{L}\p{N}]/gu,'').slice(0,3).toUpperCase())}</i>`};
+const ent=s=>s==0?R(16,32):[...(s==1?R(8,16):R(0,8)),...adv(s-1)];
+function rec(s){const r={};ent(s).forEach(i=>r[i]={w:0,l:0,p:[]});
+ S.sw[s].flat().forEach(m=>{r[m.a].p.push(m.b);r[m.b].p.push(m.a);if(m.w==null)return;r[m.w].w++;r[m.w==m.a?m.b:m.a].l++});return r}
+function done(s){const e=ent(s);if(e.length<16)return false;const r=rec(s);return e.every(i=>r[i].w==3||r[i].l==3)}
+const adv=s=>done(s)?ent(s).filter(i=>rec(s)[i].w==3):[];
+function nextRound(s){const e=ent(s);if(e.length<16||done(s))return;const rs=S.sw[s];
+ if(rs.length&&rs[rs.length-1].some(m=>m.w==null))return alert('Сначала заполните все матчи текущего раунда');
+ let ps=[];if(!rs.length)ps=e.slice(0,8).map((a,i)=>({a,b:e[i+8],w:null,k:'0-0'}));
+ else{const r=rec(s),act=e.filter(i=>r[i].w<3&&r[i].l<3);
+  [...new Set(act.map(i=>r[i].w+'-'+r[i].l))].forEach(k=>{const g=act.filter(i=>r[i].w+'-'+r[i].l==k);
+   while(g.length){const a=g.shift();let j=g.length-1;while(j>0&&r[a].p.includes(g[j]))j--;ps.push({a,b:g.splice(j,1)[0],w:null,k})}})}
+ rs.push(ps);save();draw()}
+function delRound(s){if(!S.sw[s].length)return;const r=S.sw[s].length-1;S.sw[s].pop();
+ for(let k=s+1;k<3;k++)S.sw[k]=[];S.po=init().po;
+ Object.keys(S.sc).forEach(k=>{const p=k.split('-');if(p[0]!='s'||(+p[1]==s&&+p[2]==r)||+p[1]>s)delete S.sc[k]});save();draw()}
+const pp=()=>{const q=adv(2),P=S.po,e=[null,null];
+ return{qf:q.length<8?[e,e,e,e]:[[0,7],[3,4],[1,6],[2,5]].map(([a,b])=>[q[a],q[b]]),sf:[[P.qf[0],P.qf[1]],[P.qf[2],P.qf[3]]],f:[[P.sf[0],P.sf[1]]]}};
+const pair=k=>{const p=k.split('-');if(p[0]=='s'){const x=S.sw[p[1]][p[2]][p[3]];return[x.a,x.b]}return pp()[p[0]][p[1]]};
+const bo=k=>{const p=k.split('-');if(p[0]=='s')return +p[1]==2||/2/.test(S.sw[p[1]][p[2]][p[3]].k)?3:1;return p[0]=='f'?5:3};
+function put(key,id,f){const p=key.split('-');
+ if(p[0]=='s'){const x=S.sw[p[1]][p[2]][p[3]];x.w=!f&&x.w==id?null:id}
+ else{const P=S.po,o=p[0]=='f'?null:P[p[0]],cur=o?o[p[1]]:P.f,v=!f&&cur==id?null:id;if(o)o[p[1]]=v;else P.f=v;
+  P.sf.forEach((w,j)=>{if(![P.qf[2*j],P.qf[2*j+1]].includes(w))P.sf[j]=null});if(!P.sf.includes(P.f))P.f=null}}
+const fin=key=>{save();draw();if(key[0]=='f'&&S.po.f!=null)boom()};
+const setW=(key,id,f)=>{put(key,id,f);fin(key)};
+function setSc(key,j,v){const s=S.sc[key]=S.sc[key]||['',''];s[j]=v.replace(/\D/g,'');const t=pair(key);
+ if(s[0]!==''&&s[1]!==''&&+s[0]!=+s[1]&&t[0]!=null&&t[1]!=null)setW(key,+s[0]>+s[1]?t[0]:t[1],1);else{save();draw()}}
+function sim(key){const[a,b]=pair(key);if(a==null||b==null)return;const n=bo(key),need=n==1?13:(n+1)/2,aw=Math.random()<Math.min(.85,Math.max(.15,.5+(b-a)*.014)),lo=n==1?rnd(12):rnd(need);
+ S.sc[key]=(aw?[need,lo]:[lo,need]).map(String);put(key,aw?a:b,1)}
+function simRound(s){if(ent(s).length<16||done(s))return;const rs=S.sw[s];
+ if(!rs.length||rs[rs.length-1].every(m=>m.w!=null))nextRound(s);
+ const ri=S.sw[s].length-1;S.sw[s][ri].forEach((m,mi)=>{if(m.w==null)sim(`s-${s}-${ri}-${mi}`)});save();draw()}
+function simStage(s){let g=0;while(ent(s).length==16&&!done(s)&&g++<6)simRound(s)}
+function simPO(){if(adv(2).length<8)return;['qf-0','qf-1','qf-2','qf-3','sf-0','sf-1','f-0'].forEach(sim);save();draw();boom()}
+function simAll(){[0,1,2].forEach(simStage);simPO()}
+function resetRes(){if(!confirm('Сбросить все результаты? Команды останутся.'))return;S.sw=[[],[],[]];S.po=init().po;S.sc={};save();draw()}
+function mc(key,a,b,lab,win){const sc=S.sc[key]||['',''];
+ const row=(i,j)=>`<div class="t${win==null||i==null?'':win==i?' w':' l'}" ${i==null?'':`onclick="setW('${key}',${i})"`}>${i==null?'<i class="lg">?</i><span class="n tbd">TBD</span>':`${L(i)}<span class="n">${N(i)}</span>${CR&&CR[i]?`<em class="rc">${CR[i].w}-${CR[i].l}</em>`:''}`}<input class="sc" value="${sc[j]}" inputmode="numeric" ${i==null?'disabled':''} onclick="event.stopPropagation()" onchange="setSc('${key}',${j},this.value)"></div>`;
+ return `<div class="m">${lab?`<small>${lab}</small>`:''}${row(a,0)}${row(b,1)}</div>`}
+const kw=k=>+k[0],kl=k=>+k[2];
+function swiss(s){const e=ent(s);
+ if(e.length<16)return '<p class="hint">Сначала завершите предыдущую стадию: 3 победы — проход дальше, 3 поражения — вылет.</p>';
+ const rs=S.sw[s],r=rec(s);CR=r;
+ let h=`<div class="bar"><button class="p" onclick="nextRound(${s})">${rs.length?'Следующий раунд':'Сгенерировать 1-й раунд'}</button><button onclick="simRound(${s})">🎲 Симулировать раунд</button><button onclick="simStage(${s})">⚡ Вся стадия</button><button onclick="delRound(${s})">Удалить последний раунд</button></div><div class="sw">`;
+ for(let ri=0;ri<5;ri++){const rd=rs[ri];h+=`<div><h3>Раунд ${ri+1}</h3>`;
+  if(!rd)h+='<div class="empty">—</div>';
+  else[...new Set(rd.map(m=>m.k))].sort((a,b)=>kw(b)-kw(a)||kl(a)-kl(b)).forEach(k=>{
+   h+=`<div class="grp"><h4><b>${k.replace('-',' : ')}</b><span>${s==2||/2/.test(k)?'BO3':'BO1'}</span></h4>`;
+   rd.forEach((m,mi)=>{if(m.k==k)h+=mc(`s-${s}-${ri}-${mi}`,m.a,m.b,'',m.w)});h+='</div>'});
+  h+='</div>'}
+ const out=(t,c,f)=>{const l=e.filter(i=>f(r[i])).sort((a,b)=>r[b].w-r[a].w||r[a].l-r[b].l);
+  return l.length?`<div class="grp"><h4 class="${c}">${t}</h4>`+l.map(i=>`<div class="res">${L(i)}<span class="n">${N(i)}</span><em>${r[i].w}-${r[i].l}</em></div>`).join('')+'</div>':''};
+ return h+`<div><h3>Итог</h3>${out('✔ Проходят дальше','g',x=>x.w==3)}${out('✘ Вылетели','r',x=>x.l==3)}</div></div>`}
+function playoffs(){CR=null;if(adv(2).length<8)return '<p class="hint">Плей-офф начнётся после завершения стадии 3 (проходят 8 команд).</p>';
+ const p=pp(),P=S.po,col=(t,g)=>`<div class="pc"><h3>${t}</h3><div class="pcol">${g}</div></div>`;
+ const g2=(k,a,w)=>`<div class="g2">${[0,1].map(j=>mc(`${k}-${a+j}`,p[k][a+j][0],p[k][a+j][1],'BO3',w[a+j])).join('')}</div>`;
+ return `<div class="bar"><button class="p" onclick="simPO()">🎲 Симулировать плей-офф</button></div><div class="pb">${col('Четвертьфиналы',g2('qf',0,P.qf)+g2('qf',2,P.qf))}${col('Полуфиналы',g2('sf',0,P.sf))}${col('Гранд-финал',`<div class="g1">${mc('f-0',p.f[0][0],p.f[0][1],'BO5',P.f)}${P.f!=null?`<div class="champ"><div>🏆</div>${N(P.f)}</div>`:''}</div>`)}</div>`}
+function teams(){CR=null;const g=(t,a,b)=>`<h5>${t}</h5><div class="grid">`+R(a,b).map(i=>`<div class="row"><b>${i+1}</b>${L(i)}<input value="${esc(S.teams[i].n)}" placeholder="Название" oninput="S.teams[${i}].n=this.value;save()" onchange="draw()"><input value="${esc(S.teams[i].l)}" placeholder="URL логотипа" oninput="S.teams[${i}].l=this.value;save()" onchange="draw()"></div>`).join('')+'</div>';
+ return `<div class="bar"><input style="max-width:280px" value="${esc(S.title)}" oninput="S.title=this.value;save();$('#ttl').textContent=this.value"><button onclick="exp()">⬇ Экспорт JSON</button><button onclick="this.nextElementSibling.click()">⬆ Импорт JSON</button><input type="file" accept=".json" hidden onchange="imp(this.files[0])"><button onclick="if(confirm('Вернуть всё к исходному состоянию?')){S=init();save();draw()}">Сбросить всё</button></div>`+
+ g('Сиды 1–8 — сразу на Стадию 3',0,8)+g('Сиды 9–16 — сразу на Стадию 2',8,16)+g('Сиды 17–32 — Стадия 1',16,32)}
+function exp(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download='cs2-major.json';a.click()}
+function imp(f){if(!f)return;f.text().then(t=>{try{S=JSON.parse(t);save();draw()}catch(e){alert('Неверный файл')}})}
+function stp(){const P=S.po,it=[0,1,2].map(s=>({t:'Стадия '+(s+1),sub:'16 → 8',d:done(s),a:ent(s).length==16&&!done(s),p:done(s)?100:S.sw[s].length*20,i:s+1}));
+ it.push({t:'Плей-офф',sub:'8 → 🏆',d:P.f!=null,a:adv(2).length==8&&P.f==null,p:P.f!=null?100:[...P.qf,...P.sf].filter(x=>x!=null).length*14,i:4});
+ $('#stp').innerHTML=it.map(x=>`<div class="st${x.d?' d':x.a?' a':''}${tab==x.i?' c':''}" onclick="tab=${x.i};draw()"><b>${x.d?'✔':x.i==4?'🏆':x.i}</b><div><strong>${x.t}</strong><small>${x.sub}</small><u><span style="width:${x.p}%"></span></u></div></div>`).join('')}
+function boom(){const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:99';c.width=innerWidth;c.height=innerHeight;document.body.append(c);
+ const x=c.getContext('2d'),A=Array.from({length:260},()=>({x:innerWidth/2,y:innerHeight*.35,vx:(Math.random()-.5)*20,vy:Math.random()*-17-4,s:Math.random()*8+4,r:Math.random()*6,h:Math.random()*360}));let t=0;
+ (function f(){x.clearRect(0,0,c.width,c.height);A.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=`hsl(${p.h} 90% 60%)`;x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);x.restore()});if(++t<240)requestAnimationFrame(f);else c.remove()})()}
+function draw(){$('#ttl').textContent=S.title;stp();$('#app').innerHTML=tab==0?teams():tab==4?playoffs():swiss(tab-1)}
+draw();
+</script>
+</body>
+</html>
